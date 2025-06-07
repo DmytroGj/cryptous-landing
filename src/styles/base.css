@@ -1,0 +1,62 @@
+@font-face {
+    font-family: 'Poppins';
+    src: url('../fonts/Poppins-Bold.woff2') format("woff2");
+    font-weight: 700;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Poppins';
+    src: url('../fonts/Poppins-Regular.woff2') format("woff2");
+    font-weight: 400;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Poppins';
+    src: url('../fonts/Poppins-Medium.woff2') format("woff2");
+    font-weight: 500;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Inter';
+    src: url('../fonts/Inter-Medium.woff2') format("woff2");
+    font-weight: 500;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Inter';
+    src: url('../fonts/Inter-SemiBold.woff2') format("woff2");
+    font-weight: 600;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Inter';
+    src: url('../fonts/Inter-Regular.woff2') format("woff2");
+    font-weight: 400;
+    font-style: normal;
+}
+
+
+
+:root {
+    --background-color: #1B004E;
+    --button-color: #eb5757;
+    --button-link-color: #D7C2FF;
+
+    --poppins-font: "Poppins";
+    --inter-font: "Inter";
+}
+
+body {
+    background-color: var(--background-color);
+}
+
+.container {
+    width: 100%;
+    padding-inline: 15px;
+    max-width: clamp(320px, 81.25vw + 30px, 1590px);
+}

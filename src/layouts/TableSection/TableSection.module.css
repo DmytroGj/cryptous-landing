@@ -1,0 +1,163 @@
+.tableContainer {
+    font-family: var(--inter-font), sans-serif;
+    margin: 0 auto 110px;
+    font-weight: 500;
+    font-size: 14px;
+    color: white;
+}
+
+.h2 {
+    font-family: var(--poppins-font), sans-serif;
+    font-weight: 700;
+    text-align: center;
+    font-size: clamp(1.25rem, 1.036rem + 1.07vw, 2rem);
+    margin-bottom: 60px;
+}
+
+
+.table {
+    border-collapse: collapse;
+    width: 100%;
+
+
+    & th {
+        text-align: center;
+        padding-block: 15px;
+    }
+    & td {
+        text-align: center;
+        padding-block: 27px ;
+    }
+    & tr {
+        border-block: 0.6px solid #BDBDBD;
+    }
+}
+
+
+
+.thead {
+
+    & th:first-child {
+        text-align: left;
+    }
+}
+
+
+
+.tbody {
+    & tr {
+
+     & td:first-child {
+         display: flex;
+         flex-direction: row;
+         gap: 10px;
+         align-items: center;
+         text-align: left;
+     }
+    }
+}
+
+
+.icon {
+    width: 25px;
+    height: 25px;
+}
+
+
+.positive {
+    color: #1AFF7C;
+}
+.negative {
+    color: #FF1A1A;
+}
+
+
+
+
+
+
+
+@media (max-width: 768px) {
+    .thead {
+
+        & tr {
+
+            & th:nth-child(5) {
+                display: none;
+            }
+        }
+    }
+
+    .tbody {
+        & tr {
+
+            & td:nth-child(5) {
+                display: none;
+            }
+        }
+    }
+}
+
+@media (max-width: 700px) {
+    .thead {
+
+        & tr {
+
+            & th:nth-child(4) {
+                display: none;
+            }
+        }
+    }
+
+    .tbody {
+        & tr {
+
+            & td:nth-child(4) {
+                display: none;
+            }
+        }
+    }
+}
+
+@media (max-width: 540px) {
+    .thead {
+
+        & tr {
+
+            & th:nth-child(3) {
+                display: none;
+            }
+        }
+    }
+
+    .tbody {
+        & tr {
+
+            & td:nth-child(3) {
+                display: none;
+            }
+        }
+    }
+}
+@media (max-width: 440px) {
+    .thead {
+
+        & tr {
+
+            & th:nth-child(2) {
+                display: none;
+            }
+        }
+    }
+
+    .tbody {
+        & tr {
+
+            & td:nth-child(2) {
+                display: none;
+            }
+        }
+    }
+}
+
+

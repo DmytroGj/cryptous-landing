@@ -1,0 +1,125 @@
+.section {
+    padding: 110px 0 100px 0
+
+}
+
+
+.container {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 215px;
+    margin: 0 auto;
+}
+
+
+.textWrapper {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.buttonWrapper {
+    display: flex;
+    flex-direction: row;
+    gap: 30px;
+}
+
+
+.contentWrapper {
+    font-family: var(--poppins-font), sans-serif;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+
+
+    & h3 {
+        font-weight: 700;
+        font-size: clamp(1.25rem, 1.036rem + 1.07vw, 2rem);
+    }
+
+    & p {
+        max-width: 500px;
+        font-family: var(--inter-font), sans-serif;
+        line-height: 165%;
+        font-weight: 400;
+        font-size: clamp(0.875rem, 0.821rem + 0.27vw, 1.063rem);
+    }
+}
+
+
+
+.phoneImage {
+    max-width: 100%;
+    justify-self: flex-start;
+}
+
+.phoneImageAdaptive {
+    display: none;
+}
+
+.buttonWrapperAdaptive {
+    display: none;
+}
+
+
+
+@media (max-width: 1280px) {
+    .phoneImage {
+        transform: scale(0.8);
+    }
+
+    .container {
+        gap: 120px;
+    }
+}
+
+@media (max-width: 1024px) {
+    .phoneImage {
+        transform: scale(0.6);
+    }
+
+    .container {
+        gap: 70px;
+    }
+}
+
+@media (max-width: 1024px) {
+    .phoneImage {
+        transform: scale(1);
+        max-height: 252px;
+        height: 265px;
+    }
+
+    .container {
+        flex-direction: column;
+        gap: 30px;
+    }
+
+    .section {
+        padding-block: 70px;
+    }
+
+    .contentWrapper {
+        align-items: center;
+
+        & h3 {
+            text-align: center;
+        }
+
+        & p {
+            text-align: center;
+        }
+    }
+}
+
+@media (max-width: 550px) {
+    .buttonWrapper {
+
+        & img {
+            width: 100px;
+            height: 35px;
+        }
+    }
+}

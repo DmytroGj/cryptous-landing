@@ -1,0 +1,115 @@
+.section {
+    padding: 92px 0 110px 0;
+}
+
+.container {
+    margin: 0 auto;
+}
+
+.visuallyHidden {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    margin: -1px;
+    padding: 0;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
+}
+
+
+.title {
+    font-family: var(--poppins-font), sans-serif;
+    font-size: clamp(1.5rem, 1.036rem + 2.32vw, 3.125rem);
+    font-weight: 700;
+    color: white;
+    text-align: center;
+    margin-bottom: 14px;
+}
+
+.text {
+    font-family: var(--inter-font), sans-serif;
+    font-size: clamp(0.875rem, 0.696rem + 0.89vw, 1.5rem);
+    font-weight: 400;
+    line-height: 117%;
+    color: white;
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+
+.formWrapper {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+
+    & .form {
+        width: 100%;
+        max-width: 578px;
+        position: relative;
+
+        & input {
+            width: 100%;
+            height: 74px;
+            padding: 0 0 0 21px;
+            border: 2px solid white;
+            border-radius: 37px;
+            background: transparent;
+
+            &::placeholder {
+                color: white;
+                font-size: clamp(0.875rem, 0.821rem + 0.27vw, 1.063rem);
+            }
+
+            &:focus {
+                outline: none;
+                color: white;
+            }
+        }
+    }
+}
+
+
+.inputWrapper {
+    position: relative;
+
+    & .button {
+        position: absolute;
+        top: 50%;
+        transform: translateY(-50%);
+        right: 5px;
+
+    }
+}
+
+
+
+
+
+@media (max-width: 600px) {
+    .section {
+        padding: 50px 0 55px 0;
+    }
+
+    .formWrapper {
+
+        & .form {
+            max-width: 343px;
+
+            & input {
+                height: 48px;
+
+                &::placeholder {
+                    font-size: 12px;
+                }
+            }
+        }
+    }
+
+    .button {
+        padding: 13px 10px;
+        width: 100px;
+        height: 40px;
+    }
+}

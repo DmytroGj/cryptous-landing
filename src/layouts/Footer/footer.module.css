@@ -1,0 +1,93 @@
+.footer {
+    padding: 80px 0 50px 0;
+    background: linear-gradient(197deg, #4e0062 0%, #220076 100%);
+}
+
+
+.container {
+    margin: 0 auto;
+}
+
+
+.textContainer {
+    display: flex;
+    flex-direction: row;
+    column-gap: 140px;
+    row-gap: 50px;
+    justify-content: flex-start;
+    flex-wrap: wrap;
+    margin-bottom: 60px;
+
+    & .textBlock {
+        font-family: var(--inter-font), sans-serif;
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+
+        & h1 {
+            font-size: 18px;
+            font-weight: 600;
+            color: white;
+            margin-bottom: 32px;
+        }
+
+        & a {
+            text-decoration: none;
+            font-size: 15px;
+            font-weight: 400;
+            color: #BCBCBC;
+        }
+
+        & a:not(:last-child) {
+            margin-bottom: 10px;
+        }
+    }
+}
+
+
+.line {
+    border: none;
+    height: 1px;
+    background-color: #BCBCBC;
+    margin-bottom: 45px;
+}
+
+
+.socialWrapper {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+
+    & > p {
+        font-family: var(--inter-font), sans-serif;
+        font-size: 14px;
+        font-weight: 400;
+        color: #BCBCBC;
+    }
+}
+
+
+.listWrapper {
+    transition: all 0.2s ease-in;
+
+
+    & ul {
+        display: flex;
+        flex-direction: row;
+        gap: 17px;
+
+        & li:hover svg {
+            fill: #EB5757FF;
+        }
+
+        & li:hover rect {
+            stroke: none;
+        }
+
+        & li:hover path {
+            fill: white;
+            stroke: none;
+        }
+
+    }
+}

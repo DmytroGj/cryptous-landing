@@ -1,0 +1,116 @@
+.section {
+    background-color: #FFF6FB;
+    padding: 100px 0 110px 0;
+}
+
+.container {
+    margin: 0 auto;
+}
+
+.title {
+    font-family: var(--poppins-font), sans-serif;
+    font-size: 32px;
+    font-weight: 600;
+    text-align: center;
+    margin-bottom: 60px;
+}
+
+
+.cardContainer {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 33px;
+    justify-content: center;
+}
+
+
+.cardContent {
+    display: flex;
+    flex-direction: column;
+    padding: 0 19px 24px 19px;
+
+    & h1 {
+        font-family: var(--poppins-font), sans-serif;
+        font-weight: 500;
+        font-size: 16px;
+        line-height: 150%;
+        color: #000;
+        margin-bottom: 14px;
+    }
+
+    & > p {
+        font-family: var(--inter-font), sans-serif;
+        font-weight: 400;
+        font-size: 14px;
+        line-height: 129%;
+        letter-spacing: 0.03em;
+        color: #4F4F4F;
+        margin-bottom: 29px;
+    }
+}
+
+
+.card {
+    max-width: 368px;
+    background-color: #fff;
+    border-radius: 0 0 10px 10px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+
+    & .newsImage {
+        width: 100%;
+        border-radius: 10px 10px 0 0;
+        margin-bottom: 25px;
+    }
+}
+
+
+.infoWrapper {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+
+    & p {
+        font-family: var(--inter-font), sans-serif;
+        font-weight: 400;
+        font-size: 12px;
+        line-height: 100%;
+        letter-spacing: 0.03em;
+        color: #616161;
+    }
+
+    & p:nth-child(2) {
+        position: relative;
+
+        &:before {
+            content: "";
+            position: absolute;
+            background-image: url("/src/assets/icons/calendar.svg");
+            width: 10px;
+            height: 10px;
+            background-repeat: no-repeat;
+            background-size: contain;
+            top: 50%;
+            transform: translateY(-50%);
+            left: -15px;
+        }
+    }
+
+    & p:last-child {
+        position: relative;
+
+        &:before {
+            content: "";
+            position: absolute;
+            background-image: url("/src/assets/icons/clock.svg");
+            width: 10px;
+            height: 10px;
+            background-repeat: no-repeat;
+            background-size: contain;
+            top: 50%;
+            transform: translateY(-50%);
+            left: -15px;
+        }
+    }
+
+}

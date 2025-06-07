@@ -1,0 +1,69 @@
+.button {
+    width: 155px;
+    font-family: var(--poppins-font), sans-serif;
+    font-weight: 500;
+    font-size: clamp(0.813rem, 0.741rem + 0.36vw, 1.063rem);
+    background: transparent;
+    line-height: 1;
+    color: white;
+    border: 2px solid var(--button-color);
+    border-radius: 50px;
+    padding: 0 30px;
+    height: 45px;
+    white-space: nowrap;
+    transition: all 0.3s ease-in;
+
+    }
+
+
+.headerButton1 {
+
+    &:hover {
+        transform: translateY(-0.25rem);
+        background-color: rgba(235, 87, 87, 1);
+        box-shadow: 0 0 0.5em 0 rgba(255, 195, 195, 0.7);
+    }
+
+    &:active {
+        background-color: rgba(235, 87, 87, 0.7);
+        transform: translateY(0.05rem);
+    }
+}
+
+
+.headerButton2 {
+    width: 190px;
+    background-color: var(--button-color);
+    border: none;
+
+    &:hover {
+        transform: translateY(-0.25rem);
+        box-shadow: 0 0 0.5em 0 rgba(255, 195, 195, 0.7);
+    }
+
+    &:active {
+        transform: translateY(0.05rem);
+    }
+}
+
+
+.buttonCTA {
+    background-color: rgba(235, 87, 87, 1);
+    text-align: center;
+    border: none;
+    width: 139px;
+    height: 62px;
+    padding: 19px 26.5px;
+
+    &:hover {
+        box-shadow: -5px 0 10px rgba(255, 195, 195, 0.7);
+    }
+
+    &:active {
+        box-shadow: inset 0 0 10px rgba(0, 0, 0, 0.50);
+    }
+
+}
+
+
+
