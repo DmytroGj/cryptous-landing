@@ -6,26 +6,31 @@ import Button from "../../components/Button/Button.jsx";
 import ill from "../../assets/images/ill.svg";
 import frame from "../../assets/images/Frame.svg";
 
-
 const Header = () => {
     return (
-        <header className={headerStyles.header}>
+        <header className={headerStyles.header} style={{ position: 'relative', zIndex: 99999, pointerEvents: 'auto' }}>
             <div className={`container ${headerStyles.headerContainer}`}>
 
                 <div className={`${headerStyles.logoWrapper}`}>
-                    <a href="#!"><img src={`${LogoHeader}`} alt=""/></a>
+                    {/* Логотип веде на головну */}
+                    <a href="/"><img src={`${LogoHeader}`} alt="Logo"/></a>
                 </div>
+
                 <nav className={`${headerStyles.navbar}`}>
                     <ul className={`${headerStyles.navbarList}`}>
-                        <li><a href="">Home</a></li>
-                        <li><a href="">Company</a></li>
-                        <li><a href="">About</a></li>
-                        <li><a href="">Pricing</a></li>
-                        <li><a href="">Team</a></li>
-                        <li><a href="">Contact</a></li>
-                        <li><a href="">Blog</a></li>
+                        {/* ТЕСТ: Кнопка Home веде на Google */}
+                        <li><a href="https://google.com" target="_blank" rel="noreferrer">Home</a></li>
+
+                        {/* Інші кнопки (якорі) */}
+                        <li><a href="#company">Company</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#pricing">Pricing</a></li>
+                        <li><a href="#team">Team</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                        <li><a href="#blog">Blog</a></li>
                     </ul>
                 </nav>
+
                 <Button variant="headerButton1" className={`${headerStyles.headerButton1}`}>
                     Trade Now
                 </Button>
